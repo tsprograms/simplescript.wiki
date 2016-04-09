@@ -5,5 +5,6 @@ Current TODOs include:
 * Add division function.
 * Add modulus function.
 * Add subtraction function and negative numbers.
-* Add string method to get char at a given point
+* Add string method to get char at a given point.
 * Add ability to make a function.
+* Fix statements beginning with parentheses.
