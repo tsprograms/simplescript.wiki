@@ -4,3 +4,4 @@ Current TODOs include:
 * Add subtraction function and negative numbers.
 * Add string method to get char at a given point (and a method method).
 * Fix statements beginning with parentheses?
+* Fix tokenizer...
