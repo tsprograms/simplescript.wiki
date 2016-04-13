@@ -25,6 +25,8 @@ Here are some of the most useful variables and functions:
  * `(< num1 num2)` - This function returns whether `num1` is less than `num2`.
  * `(>= num1 num2)` - This function returns whether `num1` is greater than or equal to `num2`.
  * `(<= num1 num2)` - This function returns whether `num1` is less than or equal to `num2`.
+ * `(& val1 val2 val3 ... valN)` - This function returns whether all the specified values are truthy.
+ * `(| val1 val2 val3 ... valN)` - This function returns whether any of the specified values are truthy.
  * `true` - This value is the boolean truth value.
  * `false` - This value is the boolean not-truth value.
  * `nil` - This value is the error value, or the value when there isn't a result. For example, `√ -1` returns `nil` since imaginary numbers are not implemented in SimpleScript.
