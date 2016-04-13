@@ -14,6 +14,10 @@ Here are some of the most useful variables and functions:
  * `(! value)` - This function converts `value` to a boolean and returns the boolean's logical opposite.
  * `(? condition funcIfTrue funcIfFalse)` - If neither `ifTrue` nor `ifFalse` are passed, this function converts `condition` to a boolean and returns it. Otherwise, `ifTrue` is executed if `condition` is truthy, and `ifFalse` (if it exists) is executed if `condition` is not truthy.
  * `(?.. conditionFunction whileFunction)` - This function evaluates `conditionFunction` (`conditionFunction` is passed the loop count). If it is truthy, `whileFunction` is executed (with the evaluated condition passed to it) and the process is repeated. Otherwise, the function ends.
+ * `(>> output)` - This function outputs `output`.
+ * `(<< inputMessage)` - This function prompts the user for input by displaying `inputMessage`. It returns the user's input.
+ * `(++ val1 val2 val3 ... valN)` - This function returns the last value of all those passed.
+ * `(" val1 val2 val3 ... valN)` - This function converts each value to a string. It then returns all those strings joined with spaces.
  * `true` - This value is the boolean truth value.
  * `false` - This value is the boolean not-truth value.
  * `nil` - This value is the error value, or the value when there isn't a result. For example, `√ -1` returns `nil` since imaginary numbers are not implemented in SimpleScript.
