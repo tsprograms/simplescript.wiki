@@ -2,6 +2,7 @@ In SimpleScript, there are many built-in functions. There are also a few standar
 
 Here are some of the most useful:
  * `(= identifier value)` - This function sets a variable (with a string identifier) to the specified value. It returns `true` on success and `false` on failure (if the variable name is reserved). 
+ * `(: identifier)` - This function returns the value for a variable with identifier `identifier`.
  * `(+ val1 val2 val3 ... valN)` - This function takes any number of strings/numbers and adds them all together. Note that they must all be the same type.
  * `(- val1 val2 val3 ... valN)` - This function takes any number of numbers and subtracts them from one another. For example, `(- 3 5)` would return `-2`.
  * `true` - This value is the boolean truth value.
