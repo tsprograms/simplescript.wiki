@@ -4,7 +4,10 @@ Here are some of the most useful:
  * `(= identifier value)` - This function sets a variable (with a string identifier) to the specified value. It returns `true` on success and `false` on failure (if the variable name is reserved). 
  * `(: identifier)` - This function returns the value for a variable with identifier `identifier`.
  * `(+ val1 val2 val3 ... valN)` - This function takes any number of strings/numbers and adds them all together. Note that they must all be the same type.
- * `(- val1 val2 val3 ... valN)` - This function takes any number of numbers and subtracts them from one another. For example, `(- 3 5)` would return `-2`.
+ * `(- num1 num2 num3 ... numN)` - This function takes any number of numbers and subtracts them from one another. For example, `(- 3 5)` would return `-2`.
+ * `(/ numerator denominator)` - This function divides `numerator` by `denominator`.
+ * `(* num1 num2 num3 ... numN)` - This function multiplies all the specified parameters together. See below for an alternate form of this function.
+ * `(* string numberOfTimes)` - This function returns `string` repeated `numberOfTimes` times.
  * `true` - This value is the boolean truth value.
  * `false` - This value is the boolean not-truth value.
  * `nil` - This value is the error value, or the value when there isn't a result. For example, `√ -1` returns `nil` since imaginary numbers are not implemented in SimpleScript.
