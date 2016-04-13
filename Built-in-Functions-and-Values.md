@@ -18,6 +18,8 @@ Here are some of the most useful variables and functions:
  * `(<< inputMessage)` - This function prompts the user for input by displaying `inputMessage`. It returns the user's input.
  * `(++ val1 val2 val3 ... valN)` - This function returns the last value of all those passed.
  * `(" val1 val2 val3 ... valN)` - This function converts each value to a string. It then returns all those strings joined with spaces.
+ * `(== val1 val2 val3 ... valN)` - This function checks whether all specified values are equal. If they are, it returns `true`. Otherwise, it returns `false`.
+ * `(!= val1 val2 val3 ... valN)` - This function checks whether all specified values are unique. If they are, it returns `true`. Otherwise, it returns `false`.
  * `true` - This value is the boolean truth value.
  * `false` - This value is the boolean not-truth value.
  * `nil` - This value is the error value, or the value when there isn't a result. For example, `√ -1` returns `nil` since imaginary numbers are not implemented in SimpleScript.
