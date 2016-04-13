@@ -20,6 +20,8 @@ Here are some of the most useful variables and functions:
  * `(" val1 val2 val3 ... valN)` - This function converts each value to a string. It then returns all those strings joined with spaces.
  * `(== val1 val2 val3 ... valN)` - This function checks whether all specified values are equal. If they are, it returns `true`. Otherwise, it returns `false`.
  * `(!= val1 val2 val3 ... valN)` - This function checks whether all specified values are unique. If they are, it returns `true`. Otherwise, it returns `false`.
+ * `(> num1 num2)` - This function returns whether `num1` is greater than `num2`.
+ * `(< num1 num2)` - This function returns whether `num1` is less than `num2`.
  * `true` - This value is the boolean truth value.
  * `false` - This value is the boolean not-truth value.
  * `nil` - This value is the error value, or the value when there isn't a result. For example, `√ -1` returns `nil` since imaginary numbers are not implemented in SimpleScript.
