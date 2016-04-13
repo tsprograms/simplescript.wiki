@@ -1,4 +1,5 @@
 In SimpleScript, there are many built-in functions. There are also a few standard values that are set as reserved variables.
+
 Note that all values must be accessed via the `:` function when the raw value is desired.
 When calling functions, this is not necessary.
 
