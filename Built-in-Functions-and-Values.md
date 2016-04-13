@@ -3,7 +3,7 @@ In SimpleScript, there are many built-in functions. There are also a few standar
 Note that all values must be accessed via the `:` function when the raw value is desired.
 When calling functions, this is not necessary.
 
-Here are some of the most useful:
+Here are some of the most useful variables and functions:
  * `(= identifier value)` - This function sets a variable (with a string identifier) to the specified value. It returns `true` on success and `false` on failure (if the variable name is reserved). 
  * `(: identifier)` - This function returns the value for a variable with identifier `identifier`.
  * `(+ val1 val2 val3 ... valN)` - This function takes any number of strings/numbers and adds them all together. Note that they must all be the same type.
@@ -11,6 +11,8 @@ Here are some of the most useful:
  * `(/ numerator denominator)` - This function divides `numerator` by `denominator`.
  * `(* num1 num2 num3 ... numN)` - This function multiplies all the specified parameters together. See below for an alternate form of this function.
  * `(* string numberOfTimes)` - This function returns `string` repeated `numberOfTimes` times.
+ * `(! value)` - This function converts `value` to a boolean and returns the boolean's logical opposite.
+ * `(? condition *funcIfTrue* *funcIfFalse*) - If neither ifTrue nor ifFalse are passed, this functions converts `condition` to a boolean and returns it. Otherwise, `ifTrue` is executed if `condition` is truthy, and `ifFalse` (if it exists) is executed if `condition` is not truthy.
  * `true` - This value is the boolean truth value.
  * `false` - This value is the boolean not-truth value.
  * `nil` - This value is the error value, or the value when there isn't a result. For example, `√ -1` returns `nil` since imaginary numbers are not implemented in SimpleScript.
