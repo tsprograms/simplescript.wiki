@@ -1,5 +1,6 @@
 In SimpleScript, there are many built-in functions. There are also a few standard values that are set as reserved variables.
-Note that all values (not functions) must be accessed via the `:` function.
+Note that all values must be accessed via the `:` function when the raw value is desired.
+When calling functions, this is not necessary.
 
 Here are some of the most useful:
  * `(= identifier value)` - This function sets a variable (with a string identifier) to the specified value. It returns `true` on success and `false` on failure (if the variable name is reserved). 
