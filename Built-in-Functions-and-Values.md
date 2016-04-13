@@ -12,6 +12,8 @@ Here are some of the most useful variables and functions:
  * `(% dividend divisor)` - This function returns the remainder after dividing `dividend` by `divisor` (also known as the modulus).
  * `(* num1 num2 num3 ... numN)` - This function multiplies all the specified parameters together. See below for an alternate form of this function.
  * `(* string numberOfTimes)` - This function returns `string` repeated `numberOfTimes` times. See above for an alternate form of this function.
+ * `(^ number power)` - This function returns `number` raised to `power`.
+ * `(√ number degree)` - This function returns the `degree` root of `number`, or the square root of `number` if `degree` is not specified.
  * `(! value)` - This function converts `value` to a boolean and returns the boolean's logical opposite.
  * `(? condition funcIfTrue funcIfFalse)` - If neither `ifTrue` nor `ifFalse` are passed, this function converts `condition` to a boolean and returns it. Otherwise, `ifTrue` is executed if `condition` is truthy, and `ifFalse` (if it exists) is executed if `condition` is not truthy.
  * `(?.. conditionFunction whileFunction)` - This function evaluates `conditionFunction` (`conditionFunction` is passed the loop count). If it is truthy, `whileFunction` is executed (with the evaluated condition passed to it) and the process is repeated. Otherwise, the function ends.
