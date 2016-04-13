@@ -1,1 +1,1 @@
-Try coding SimpleScript [here](http://tsprograms.github.io/simplescript/).
+Try coding some SimpleScript [here](http://tsprograms.github.io/simplescript/).
