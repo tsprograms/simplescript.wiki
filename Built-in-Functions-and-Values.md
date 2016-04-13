@@ -8,9 +8,10 @@ Here are some of the most useful variables and functions:
  * `(: identifier)` - This function returns the value for a variable with identifier `identifier`.
  * `(+ val1 val2 val3 ... valN)` - This function takes any number of strings/numbers and adds them all together. Note that they must all be the same type.
  * `(- num1 num2 num3 ... numN)` - This function takes any number of numbers and subtracts them from one another. For example, `(- 3 5)` would return `-2`.
- * `(/ numerator denominator)` - This function divides `numerator` by `denominator`.
+ * `(/ dividend divisor)` - This function divides `dividend` by `divisor`.
+ * `(% dividend divisor)` - This function returns the remainder after dividing `dividend` by `divisor` (also known as the modulus).
  * `(* num1 num2 num3 ... numN)` - This function multiplies all the specified parameters together. See below for an alternate form of this function.
- * `(* string numberOfTimes)` - This function returns `string` repeated `numberOfTimes` times.
+ * `(* string numberOfTimes)` - This function returns `string` repeated `numberOfTimes` times. See above for an alternate form of this function.
  * `(! value)` - This function converts `value` to a boolean and returns the boolean's logical opposite.
  * `(? condition funcIfTrue funcIfFalse)` - If neither `ifTrue` nor `ifFalse` are passed, this function converts `condition` to a boolean and returns it. Otherwise, `ifTrue` is executed if `condition` is truthy, and `ifFalse` (if it exists) is executed if `condition` is not truthy.
  * `(?.. conditionFunction whileFunction)` - This function evaluates `conditionFunction` (`conditionFunction` is passed the loop count). If it is truthy, `whileFunction` is executed (with the evaluated condition passed to it) and the process is repeated. Otherwise, the function ends.
