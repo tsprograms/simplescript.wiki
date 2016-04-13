@@ -5,3 +5,6 @@
 
 ###### Development
 [Current TODOs](TODO)
+
+###### Other
+[JavaScript REPL](http://tsprograms.github.io/simplescript/)
